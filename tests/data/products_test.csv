@@ -1,0 +1,4 @@
+
+product_id,name,price,current_stock,on_order,daily_demand,lead_time,safety_stock
+201,Test Milk,60.0,20,10,8.0,3,5
+202,Test Bread,40.0,35,5,12.0,2,8
